@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-08-11T00:00:00.000Z",
+  "generatedAt": "2026-08-12T04:06:56.044Z",
   "profile": {
-    "currentVersion": 1,
+    "currentVersion": 2,
     "versions": [
       {
         "version": 1,
-        "createdAt": "2026-08-11T00:00:00.000Z",
+        "createdAt": "2026-08-12T02:54:33.005Z",
         "summary": "No research profile has been processed yet.",
         "topics": [],
         "methods": [],
@@ -15,7 +15,119 @@
         "exclusions": [],
         "seeds": [],
         "changeSummary": [
-          "Created an empty public dashboard snapshot."
+          "Created an empty local research profile."
+        ]
+      },
+      {
+        "version": 2,
+        "createdAt": "2026-08-12T04:06:06.513Z",
+        "summary": "The active research profile focuses on how divergence choices, especially symmetric and chi-squared/Pearson-style regularization, shape policy updates, robustness, and performance in offline reinforcement learning and preference-based alignment.",
+        "topics": [
+          {
+            "name": "Divergence-regularized offline reinforcement learning",
+            "weight": 96,
+            "evidence": [
+              "Core inbox text asks how different divergences shape optimal policies and reinforcement learning performance.",
+              "arXiv:2508.04225 studies symmetric behavior regularized policy optimization for offline reinforcement learning."
+            ]
+          },
+          {
+            "name": "Policy optimization under distribution shift",
+            "weight": 92,
+            "evidence": [
+              "arXiv:2508.04225 frames BRPO as a way to mitigate offline RL distribution shift.",
+              "arXiv:2407.13399 studies offline alignment drift and overoptimization when optimizing an offline reward model."
+            ]
+          },
+          {
+            "name": "Preference optimization and alignment robustness",
+            "weight": 86,
+            "evidence": [
+              "arXiv:2407.13399 proposes chi-squared Preference Optimization as an offline alignment algorithm robust to overoptimization.",
+              "The submitted note links divergence choice to optimal policy and RL algorithm performance."
+            ]
+          },
+          {
+            "name": "Symmetric versus asymmetric divergence geometry",
+            "weight": 84,
+            "evidence": [
+              "arXiv:2508.04225 explicitly compares symmetric and asymmetric regularization in BRPO.",
+              "The paper highlights one-sided bias, near-boundary policy updates, and projection geometry consistency."
+            ]
+          },
+          {
+            "name": "Theoretical guarantees for practical RL algorithms",
+            "weight": 78,
+            "evidence": [
+              "arXiv:2407.13399 emphasizes sample-complexity guarantees and single-policy concentrability.",
+              "arXiv:2508.04225 combines closed-form policy expressions, stable surrogates, approximation bounds, and benchmark evaluation."
+            ]
+          }
+        ],
+        "methods": [
+          "Behavior Regularized Policy Optimization",
+          "Direct Preference Optimization variants",
+          "Offline reinforcement learning",
+          "Preference-based alignment",
+          "Finite-series approximation of f-divergences",
+          "Pessimism under uncertainty",
+          "Closed-form policy update derivation",
+          "Benchmark evaluation on D4RL"
+        ],
+        "mathematics": [
+          "f-divergences",
+          "Pearson-Vajda divergences",
+          "chi-squared divergence",
+          "KL regularization",
+          "Symmetric divergence regularization",
+          "Policy projection geometry",
+          "Single-policy concentrability",
+          "Approximation error bounds"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.CL"
+        ],
+        "exclusions": [
+          "Purely supervised language model alignment without policy-optimization or divergence analysis",
+          "Online-only reinforcement learning work without offline distribution-shift considerations",
+          "Empirical benchmark papers that do not analyze the role of regularization or divergence choice"
+        ],
+        "seeds": [
+          {
+            "id": "seed-arxiv-2407.13399",
+            "title": "Correcting the Mythos of KL-Regularization: Direct Alignment without Overoptimization via Chi-Squared Preference Optimization",
+            "sourceType": "arxiv",
+            "label": "core",
+            "arxivId": "2407.13399",
+            "active": true,
+            "addedAt": "2026-08-12T04:00:16.614Z"
+          },
+          {
+            "id": "seed-arxiv-2508.04225",
+            "title": "Symmetric Behavior Regularized Policy Optimization",
+            "sourceType": "arxiv",
+            "label": "core",
+            "arxivId": "2508.04225",
+            "active": true,
+            "addedAt": "2026-08-12T04:00:51.578Z"
+          },
+          {
+            "id": "seed-text-divergence-policy-rl",
+            "title": "Interest in how divergence choice shapes optimal policies and RL performance",
+            "sourceType": "text",
+            "label": "core",
+            "active": true,
+            "addedAt": "2026-08-12T04:00:16.614Z"
+          }
+        ],
+        "changeSummary": [
+          "Added a core focus on divergence-regularized offline reinforcement learning.",
+          "Added policy-optimization distribution shift as a high-weight research signal.",
+          "Added preference optimization and alignment robustness from the chi-squared Preference Optimization seed.",
+          "Added symmetric versus asymmetric divergence geometry from the symmetric BRPO seed.",
+          "Added likely arXiv categories cs.LG, cs.AI, and cs.CL."
         ]
       }
     ]
@@ -24,5 +136,20 @@
     "runs": [],
     "papers": []
   },
-  "activity": []
+  "activity": [
+    {
+      "id": "2e1d6e1c-2102-44fd-bf13-181737045903",
+      "at": "2026-08-12T04:06:06.524Z",
+      "type": "profile",
+      "title": "Profile updated to v2",
+      "detail": "The active research profile focuses on how divergence choices, especially symmetric and chi-squared/Pearson-style regularization, shape policy updates, robustness, and performance in offline reinforcement learning and preference-based alignment.",
+      "changes": [
+        "Added a core focus on divergence-regularized offline reinforcement learning.",
+        "Added policy-optimization distribution shift as a high-weight research signal.",
+        "Added preference optimization and alignment robustness from the chi-squared Preference Optimization seed.",
+        "Added symmetric versus asymmetric divergence geometry from the symmetric BRPO seed.",
+        "Added likely arXiv categories cs.LG, cs.AI, and cs.CL."
+      ]
+    }
+  ]
 }
